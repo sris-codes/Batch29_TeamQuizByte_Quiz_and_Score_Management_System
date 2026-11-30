@@ -1,5 +1,11 @@
 # Batch29_TeamQuizByte_Quiz_and_Score_Management_System
-This is a project based on the quiz and score management  system on which  we have built a  simple quiz system in the programming language  C , 
+
+WE ARE QUIZ BYTE! 
+from batch-29, Team members- Sristi Singh, Harshal Singh ,Dhwani Jindal
+
+This is a project based on the quiz and score management  system on which  we have built a  simple quiz system in the programming language  C 
+
+
 OUR MAIN OBJECTIVE IS TO FIND THE SOLUTION  FOR THE PROBLEM 
 OF  Manually checking quiz answers and recording marks takes time and can lead to mistakes .
 
