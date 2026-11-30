@@ -20,3 +20,8 @@ OUR OBJECTIVES:-
 We have used simple concepts of C programming language :-
 Arrays,  Structures, Loops and conditional statements for creating this simple quiz system 
 
+In the files uploaded :-
+we have included 
+1. C code
+2. PPT ( in the ppt we have only included our explanation and main logic of code , screenshot of output is attached individually )
+4. Screenshot of the Output 
