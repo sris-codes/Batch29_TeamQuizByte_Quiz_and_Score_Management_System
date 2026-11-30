@@ -18,6 +18,20 @@ OUR OBJECTIVES:-
 • Display the final score, percentage, and performance category
 we have taken the limit of 20 students for taking the quiz and also defined the criteria for measuring the quiz performance in  the code.
 
+FUNCTION OF QUIZ AND SCORE MANAGMENT SYSTEM 
+Features
+
+* Student Details Entry: Allows users to enter and store student names and classes.
+* Multiple-Choice Quiz: Contains 5 basic C programming questions with four options each.
+* Automatic Score Calculation: Checks answers and awards 1 mark for every correct answer.
+* Percentage Calculation: Automatically calculates the student’s percentage based on their score.
+* Performance Evaluation: Classifies performance as Excellent, Good, Average, or Needs Improvement.
+* Student Record Management: Stores and displays student names, classes, and quiz scores.
+* Multiple Student Support: Can store records of up to 20 students.
+* Input Validation: Prevents students from taking the quiz without entering their details and checks the maximum student limit.
+* Menu-Driven Interface: Provides four options: Enter Student Details, Take Quiz, Display Student Records, and Exit.
+* Easy to Use: Simple console-based interface with clear instructions.
+
 We have used simple concepts of C programming language :-
 Arrays,  Structures, Loops and conditional statements for creating this simple quiz system 
 
@@ -25,4 +39,5 @@ In the files uploaded :-
 we have included 
 1. C code
 2. PPT ( in the ppt we have only included our explanation and main logic of code , screenshot of output is attached individually )
-4. Screenshot of the Output  is shared in the form of word document 
+4. Screenshot of the Output  is shared in the form of word document
+5.  algorithm is uploaded in form of  word document 
