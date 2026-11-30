@@ -24,4 +24,4 @@ In the files uploaded :-
 we have included 
 1. C code
 2. PPT ( in the ppt we have only included our explanation and main logic of code , screenshot of output is attached individually )
-4. Screenshot of the Output 
+4. Screenshot of the Output  is shared in the form of word document 
